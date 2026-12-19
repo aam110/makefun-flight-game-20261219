@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thermal Post — Ride Thermals, Drop Cargo, Land Crosswind: 5 Routes, 12 Rings, 6 Parcels</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720"></canvas>
+  <p id="fallback">Thermal Post needs a desktop browser with Canvas 2D. Keys: arrows or WASD pitch and roll, Shift throttle, Space drop parcel, F flare, P pause, R restart, 1–5 pick a route.</p>
+</main>
+<script src="src/missions-cargo.js"></script>
+<script src="src/world-terraces.js"></script>
+<script src="src/flight-model.js"></script>
+<script src="src/render-chase.js"></script>
+<script src="src/hud-instruments.js"></script>
+<script>ThermalPost.boot(document.getElementById('sky'));</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+/* Thermal Post — dawn mail-plane frame: deep teal night edge, amber instrument glow. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; min-height: 100%;
+  background: #0b1e26 radial-gradient(1200px 700px at 30% 20%, #17404d 0%, #0b1e26 62%);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: #f6ead2;
+}
+#stage {
+  min-height: 100vh; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 10px; padding: 14px;
+}
+#sky {
+  width: min(1280px, 98vw); height: auto; aspect-ratio: 16 / 9;
+  border: 3px solid #d99a3d; border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 6px rgba(20,90,96,.35), 0 0 44px rgba(217,154,61,.25);
+  background: #f2b879; cursor: crosshair; touch-action: none;
+}
+#fallback { max-width: 900px; text-align: center; font-size: 14px; line-height: 1.5; color: #cfe3dd; margin: 0; }
